@@ -56,8 +56,8 @@ SDK_SHA256 = {
 
 BOARD = "fm1"                       # fm1 (default) or smk37: BOARD env or --board
 BOARD_PREFIX = {"fm1": "FM-1_96", "smk37": "SMK-37 Pro_96"}   # identity: prefix + minor (0: a dev build)
-TEST_DIGITS = "56789"               # --test-build N: the FM-1's last digit, so that two test builds in a row differ (M-UPGRADE
-                                    # refuses the number the FM-1 already runs). Not 0 (local builds), not 1..4 (releases)
+TEST_DIGITS = "6789"                # --test-build N: the FM-1's last digit, so that two test builds in a row differ (M-UPGRADE
+                                    # refuses the number the FM-1 already runs). Not 0 (local builds), not 1..5 (releases)
 BOARD_DEFS = {"fm1": [], "smk37": ["-DBOARD_SMK37=1"]}
 MODELS = {"pro": "SMK-37 Pro", "elite": "SMK-37 Elite", "mke": "MKE-P37"}   # smk37: one keyboard, three names
 SCREEN_NAME = "FALTWERK"              # the update loader's screen (FM-1, ldr_screen.c): the name and its colour (RGB565)
