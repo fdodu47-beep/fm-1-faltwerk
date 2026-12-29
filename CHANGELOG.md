@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.5 – unreleased
+## 0.5 – 2026-12-29
 
 - **Morph** (`kit_morph.h`, as in Pochwerk): one knob takes the kit to any other one (HOME, until MORPH shows; CC 9; the editor).
   Numbers slide, switches flip half way, the steps change one after the other; any other change makes the kit as it is the
