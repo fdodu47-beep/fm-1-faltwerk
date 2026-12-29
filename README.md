@@ -131,8 +131,11 @@ Trommeln, Bässe und Gezupftes laufen mit PLAY, die Leads (2, 47–52) sind zum 
 etwas, blendet der FM-1 den Ton dafür kurz aus. Der Arbeitsstand wird 2 s nach der letzten Änderung gesichert, sobald der
 Pulser steht und nichts klingt.
 
-Pochwerk, Unterwerk und Faltwerk legen ihre Kits an dieselbe Stelle im Flash: Wer zwischen ihnen wechselt und dort
-speichert, überschreibt die Kits der anderen. Vorher im Editor als Datei sichern.
+**Beim Wechsel der Firmware** behalten Pochwerk, Unterwerk und Faltwerk ihre Kits: Jeder Synth hat seinen eigenen Platz im
+Flash. Bis Pochwerk 0.6, Unterwerk 0.5 und Faltwerk 0.4 teilten sie sich einen. Was dort von Faltwerk liegt, übernimmt die
+neue Version beim ersten Start; die Kits der anderen bleiben für diese liegen. Damit nichts mehr überschrieben wird, alle drei
+aktualisieren. Eine ältere Version sieht Kits nicht, die danach gespeichert wurden. Andere FM-1-Firmwares und die
+Original-Firmware können den Platz überschreiben: eigene Kits vorher im Editor als Datei sichern.
 
 ## Am PC bearbeiten
 
