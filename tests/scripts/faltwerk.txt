@@ -1,0 +1,20 @@
+# Faltwerk: kit 1 (BONGO) pulses 2 s, the OSC page with the timbre up, kit 2 played on the keys (SUSTAIN),
+# the LPG page, the SEQUENCER page
+300 shot
+400 btn 12
+2000 shot
+2100 enc 4 30
+2600 shot
+2800 btn 12
+3000 enc 6 1
+3200 keys 0x80
+3800 keys 0
+4000 keys 0x800
+4100 btn 4
+4600 keys 0
+4700 shot
+5000 btn 11
+5100 enc 0 2
+5200 enc 4 10
+5400 shot
+6000 end

@@ -1,0 +1,16 @@
+# Faltwerk: the PATCHBAY (HOME = 8): kit 5's cables, a new cable 4 (MOD OSC > SYMMETRY), its amount, pulled
+100 enc 6 1
+120 enc 6 1
+140 enc 6 1
+160 enc 6 1
+300 btn 8
+400 btn 12
+1500 shot
+1600 enc 0 3
+1700 enc 2 6
+1800 enc 3 4
+1900 enc 4 -6
+2600 shot
+3000 btn 3
+3400 shot
+4000 end

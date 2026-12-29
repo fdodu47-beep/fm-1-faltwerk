@@ -1,0 +1,29 @@
+# The effects: kit 1 pulses, FX = DELAY, mix up, SEL = MONO and back, FX = CHORUS, mix up; STOP: the echoes go on;
+# FX = REVERB, mix up, FX = DRIVE, up; the PATCHBAY, a cable to an effect
+400 btn 12
+700 btn 2
+900 enc 5 20
+905 enc 5 20
+1000 shot
+1500 enc 2 -1
+2000 btn 3
+2300 btn 3
+2500 btn 2
+2600 enc 4 20
+2605 enc 4 10
+2900 shot
+4000 btn 12
+4600 shot
+5000 btn 2
+5100 enc 4 20
+5300 shot
+5400 btn 12
+6500 btn 2
+6700 enc 2 14
+7200 shot
+7300 btn 8
+7400 enc 0 3
+7450 enc 2 4
+7500 enc 3 19
+7600 shot
+9000 end
