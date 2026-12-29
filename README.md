@@ -61,7 +61,7 @@ Direkt aus der Firmware gerechnet, wie der FM-1 sie über USB ausgibt, ohne Effe
 | Bedienelement | Funktion |
 | --- | --- |
 | **EDIT · LFO · ENV · ARP** | Seiten OSC · MOD · LPG · ENVELOPE |
-| **SEQ · HOME · GLO** | Seiten SEQUENCER · PATCHBAY · GLOBAL (MIDI-Kanal, SYNC AUTO/INTERNAL, Tempo, SPEAKER ON/OFF; REC = Tap-Tempo; SEL zeigt die Rechenlast und Audio-Aussetzer) |
+| **SEQ · HOME · GLO** | Seiten SEQUENCER · PATCHBAY (noch einmal: MORPH) · GLOBAL (MIDI-Kanal, SYNC AUTO/INTERNAL, Tempo, SPEAKER ON/OFF; REC = Tap-Tempo; SEL zeigt die Rechenlast und Audio-Aussetzer) |
 | **FX** | Seite DELAY, noch einmal: CHORUS, REVERB, DRIVE |
 | **ALGORITHM** | Blättert durch die Seiten |
 | **KNOB 1–4** | Die vier Regler der Seite (schnell drehen = größere Schritte) |
@@ -85,6 +85,11 @@ Direkt aus der Firmware gerechnet, wie der FM-1 sie über USB ausgibt, ohne Effe
 | CHORUS | RATE | DEPTH | MIX (0 = aus) | – | – |
 | REVERB | SIZE | DAMPING | MIX (0 = aus) | – | – |
 | DRIVE | DRIVE (0 = aus, bis +31 dB) | – | – | – | – |
+| MORPH | Ziel-Kit | MORPH | – | – | – |
+
+**Morph** (HOME, bis MORPH erscheint): K1 wählt ein Ziel-Kit, K2 führt das aktuelle Kit stufenlos dorthin. Zahlen gleiten,
+Schalter springen in der Mitte, die Schritte wechseln einer nach dem anderen. Wer unterwegs einen anderen Regler dreht, macht
+den Stand zum neuen Ausgangspunkt. SAVE speichert, was gerade zu hören ist.
 
 **Effekte:** Hinter der Stimme liegen eine Bandsättigung (DRIVE), ein Stereo-Chorus, ein Delay im Tempo des Pulsers oder
 der MIDI-Clock (T = Triole, Punkt = punktiert) und ein Hall (Freeverb), dieselben wie im Pochwerk. Chorus, Delay und Hall
@@ -115,7 +120,7 @@ unter ihren Stellungen auf.
 | 21 | MOD>TIMBRE | 29 | ENV>TIMBRE | | |
 
 Effekte: 75 DELAY TIME, 76 FEEDBACK, 77 TONE, 78 PING PONG, 94 DELAY MIX; 79 CHORUS RATE, 95 DEPTH, 93 CHORUS MIX;
-12 REVERB SIZE, 13 DAMPING, 91 REVERB MIX; 92 DRIVE.
+12 REVERB SIZE, 13 DAMPING, 91 REVERB MIX; 92 DRIVE. 9 MORPH.
 
 **Kits:** 1 BONGO · 2 WEST LEAD · 3 FOLDED BASS · 4 GAMELAN · 5 UNCERTAINTY · 6 CYCLE DRONE · 7 BELL FM · 8 AM SWARM ·
 9 DEEP KICK · 10 WOOD KICK · 11 CONGA · 12 WOODBLOCK · 13 CLAVE · 14 TOM RUN · 15 LOG DRUM · 16 TIN DRUM · 17 COWBELL
@@ -143,6 +148,10 @@ anschließen, **FM-1 verbinden** drücken und dem Browser MIDI erlauben. Alle Re
 die Kits liegen auf einer Seite; was am FM-1 gedreht wird, erscheint dort, und umgekehrt. Kits lassen sich als Datei
 sichern und wieder laden. Oben stehen Rechenlast, Spitze und
 Audio-Aussetzer des FM-1, daneben die Version der Firmware; rechts lässt sich die Seite auf Englisch umstellen. **Ohne FM-1 ausprobieren** startet dieselbe Firmware simuliert in der Seite.
+
+**Werkzeuge im Editor:** Rückgängig und Wiederholen (Strg+Z, Strg+Umschalt+Z), A/B-Vergleich zweier Fassungen, Würfel für
+Klang, Kabel und Effekte in drei Stärken (das Kabel SEQUENCE → PITCH bleibt stecken), Morph und ein Oszilloskop. Editor und Firmware aus demselben
+Release benutzen.
 
 Braucht die Firmware ab Version 0.2. Unter Windows kann oft nur ein Programm den FM-1 per MIDI benutzen: DAW und
 FM-1 Mirror schließen, wenn die Seite ihn nicht erreicht. Am Computer heißt der FM-1 jetzt „Faltwerk FM-1“.
@@ -176,13 +185,14 @@ Ohne FM-1: `tests/run_host.sh tests/scripts/faltwerk.txt`. Tabellen neu: `python
 | `firmware/src/faltwerk.c` | Die ganze Firmware: Klang, Pulser, Sequencer, Patchbay, Panel, Bildschirm |
 | `firmware/src/faltwerk_tables.h` | Frequenz-, Filter-, Hüllkurven- und Vactrol-Tabellen (aus `tools/faltwerk_tables.py`) |
 | `web/` | Der Browser-Emulator und der Editor (`editor.html`) |
+| `firmware/src/kit_morph.h`, `kit_scope.h` | Der Morph, das Oszilloskop des Editors |
 | `firmware/src/faltwerk_edit.h`, `kit_edit.h` | Was der Editor sieht und setzt, die MIDI-CCs; sein SysEx-Protokoll |
 | `firmware/src/platform.c`, `kit_*.h`, `hal/` | Die Plattform aus Dinghy/Felucca/SLOOP |
 
 Paket-Identität `FM-1_96N`. Vor einer Aufnahme in den Firmware Hub prüfen, dass `96N` dort frei ist.
 
 M-UPGRADE nimmt keine Datei an, deren Nummer schon auf dem Gerät läuft. Testbuilds aus dem Workflow bekommen deshalb
-reihum 964 bis 969 (`--test-build`), lokale Builds ohne Angabe bleiben bei 960.
+reihum 965 bis 969 (`--test-build`), lokale Builds ohne Angabe bleiben bei 960.
 
 ## Lizenz
 
