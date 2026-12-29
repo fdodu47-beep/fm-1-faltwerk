@@ -28,20 +28,21 @@ Drittes Projekt nach [Pochwerk](https://github.com/fdodu47-beep/fm-1-pochwerk) u
 
 ## Anhören
 
-Direkt aus der Firmware gerechnet, wie der FM-1 sie über USB ausgibt, ohne Effekte (`python3 tools/faltwerk_demos.py`):
+Direkt aus der Firmware gerechnet, wie der FM-1 sie über USB ausgibt, in Stereo und mit seinen eigenen Effekten (`python3 tools/faltwerk_demos.py`):
 
 | Demo | Was zu hören ist |
 | --- | --- |
-| [Bongo](docs/demos/01-bongo.mp3) | Kit 1: der Pulser schlägt das Low Pass Gate an, dann mehr TIMBRE und ein längeres RESPONSE |
-| [Wavefolder](docs/demos/02-wavefolder.mp3) | Kit 26 FOLD ACID: TIMBRE faltet die Welle auf und wieder zu, dazwischen SYMMETRY |
-| [Lead](docs/demos/03-lead.mp3) | Kit 48 FOLD LEAD, über Noten gespielt |
+| [Bongo](docs/demos/01-bongo.mp3) | Kit 1: der Pulser schlägt das Low Pass Gate an, dann mehr TIMBRE, Hall, ein längeres RESPONSE und Delay |
+| [Wavefolder](docs/demos/02-wavefolder.mp3) | Kit 26 FOLD ACID: TIMBRE faltet die Welle auf und wieder zu, dazwischen SYMMETRY; Drive, Delay und Hall |
+| [Lead](docs/demos/03-lead.mp3) | Kit 48 FOLD LEAD, über Noten gespielt, mit Chorus, Delay und Hall |
 | [Glocken](docs/demos/04-bells.mp3) | GAMELAN, TUBULAR, CHIMES, GLASS |
 | [Trommeln](docs/demos/05-drums.mp3) | DEEP KICK, CONGA, LOG DRUM, TABLA, RANDOM BONGOS, METAL HAT, SLIT DRUM |
 | [Bässe](docs/demos/06-bass.mp3) | FOLDED BASS, FM BASS, RUBBER BASS, OCTAVE BASS, SQUARE BASS |
 | [Gezupft](docs/demos/07-plucks.mp3) | KALIMBA, MARIMBA, PENTA PLUCK, HARP, KOTO |
-| [Spielt von selbst](docs/demos/08-self-playing.mp3) | Kit 57 SELF PLAYING: Zufall steuert Tonhöhe, FM, Ausklang und Faltung |
-| [Drone](docs/demos/09-drone.mp3) | Kit 53 FOLD DRONE: langsam mehr TIMBRE und SYMMETRY |
-| [Effekte](docs/demos/10-effects.mp3) | WATER DROPS, BIRDS, LASER, ROBOT TALK, CHAOS |
+| [Spielt von selbst](docs/demos/08-self-playing.mp3) | Kit 57 SELF PLAYING: Zufall steuert Tonhöhe, FM, Ausklang und Faltung; Delay und Hall |
+| [Drone](docs/demos/09-drone.mp3) | Kit 53 FOLD DRONE: langsam mehr TIMBRE und SYMMETRY, mit Chorus und Hall |
+| [Klangeffekte](docs/demos/10-effects.mp3) | WATER DROPS, BIRDS, LASER, ROBOT TALK, CHAOS |
+| [Effekt-Rundgang](docs/demos/11-effects-tour.mp3) | Kit 36 PENTA PLUCK: trocken, mit Drive, Chorus, Delay, Hall, am Ende mit allen vier |
 
 ## Die Klangerzeugung
 
