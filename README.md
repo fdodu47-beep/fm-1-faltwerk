@@ -1,5 +1,12 @@
 # Faltwerk für den FM-1
 
+**▶ [Faltwerk im Browser spielen](https://doeklong.de/assets/projekte/fm-1/faltwerk.html)** (ohne FM-1, ohne Installation) ·
+**[Video ansehen](https://www.youtube.com/watch?v=E0xhIRNR4S4)** (1:27, Pochwerk, Unterwerk und Faltwerk) ·
+[Alle drei Synths auf doeklong.de](https://doeklong.de/fm-1/)
+
+*English:* [play Faltwerk in your browser](https://doeklong.de/assets/projekte/fm-1/faltwerk.html) ·
+[watch the video](https://www.youtube.com/watch?v=E0xhIRNR4S4) · [about all three synths](https://doeklong.de/en/fm-1/)
+
 **Eine alternative Firmware für den M-VAVE FM-1 mit West-Coast-Synthese** – frei nach den tragbaren „Easel“-Instrumenten
 von der Westküste: ein Complex Oscillator mit Wavefolder, ein Low Pass Gate mit Vactrol-Verhalten, ein Pulser, eine
 5-stufige Sequenzspannung, eine Zufallsquelle und eine Patchbay, die alles verbindet. Spielbar auf den Tasten, synchron zu
